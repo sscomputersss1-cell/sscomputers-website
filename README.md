@@ -1,20 +1,5 @@
-# SS Computers website — starter full-stack build
+# Admin dashboard
 
-This package contains a responsive public website and the first working service-booking API.
+The next build step is to add a protected admin dashboard here for viewing bookings, changing status, assigning technicians, and managing AMC records.
 
-## Local/Hostinger setup
-1. Upload the files to your hosting public directory.
-2. Create a MySQL database and user.
-3. Import `database.sql` in phpMyAdmin.
-4. Copy `config/config.example.php` to `config/config.php` and enter the database credentials.
-5. Test the Book a Service form.
-
-## Next build
-- Secure admin login
-- Booking dashboard
-- Technician accounts/assignment
-- Customer booking status page
-- AMC management and renewal reminders
-- Email/WhatsApp notifications
-- Product catalogue
-- Reviews and SEO schema
+Do not expose an admin page publicly until authentication and CSRF protection are added.
